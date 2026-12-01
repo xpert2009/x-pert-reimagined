@@ -1,0 +1,8 @@
+# Keep personal portraits and source photos out of public commits.
+/my-portrait.js
+/my-photo.*
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/*.gif
